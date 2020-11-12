@@ -2,8 +2,8 @@
 
 Blurb
 
-### [Version History](https://)
+### [Version History](../Version-History)
 
-### [Known Issues](https://)
+### [Known Issues](../Known-Issues)
 
-### [Installation ](https://)
+### [Installation ](../Installation)
